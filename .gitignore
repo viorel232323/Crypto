@@ -1,5 +1,24 @@
-.cryptoenv
-.venv
-data/
-.env
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+.cryptoenv/
 
+# Secrets: NEVER commit these
+.env
+.streamlit/secrets.toml
+
+# Data: raw snapshots stay local; the small SQLite DB IS committed for Streamlit Cloud
+data/raw/
+logs/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Scratch work
+scratch/
