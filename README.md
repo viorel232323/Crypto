@@ -1,9 +1,9 @@
 # LSA Crypto Market Pipeline
 
 ![ETL](https://github.com/viorel232323/Crypto/actions/workflows/etl.yml/badge.svg)
-[![Dashboard](https://img.shields.io/badge/Streamlit-live%20dashboard-FF4B4B?logo=streamlit)](LIVE_DASHBOARD_URL)
+[![Dashboard](https://img.shields.io/badge/Streamlit-live%20dashboard-FF4B4B?logo=streamlit)](https://lsa-crypto-viorel.streamlit.app/)
 
-**Live dashboard:** LIVE_DASHBOARD_URL
+**Live dashboard:** https://lsa-crypto-viorel.streamlit.app/
 
 ## The problem
 
